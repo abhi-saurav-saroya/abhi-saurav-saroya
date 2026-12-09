@@ -11,24 +11,28 @@
 <div align="center">
 
 ### Languages
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=cpp,c,python,java,r" />
-  </p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,r" />
+</p>
 
 ### Tools & Platforms
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" alt="Jupyter" />
-    <img src="https://colab.research.google.com/img/colab_favicon_256px.png" width="48" alt="Google Colab" />
-  </p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" alt="Jupyter" />
+  <img src="https://colab.research.google.com/img/colab_favicon_256px.png" width="48" alt="Google Colab" />
+</p>
 
 ### Libraries & Packages
-  <p align="center">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,plotly,streamlit,scikitlearn" />
-  </p>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,seaborn,plotly,streamlit,scikitlearn,tensorflow" />
+</p>
+
+### Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+</p>
 
 </div>
-
 
 
 <p align="center">
@@ -39,9 +43,9 @@
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/abhi-saurav-saroya?ext=stats&theme=dark" width="60%" />
-</p>
 
-🔗 **LeetCode Profile:**: https://leetcode.com/u/abhi-saurav-saroya/
+  🔗 **LeetCode Profile:**: https://leetcode.com/u/abhi-saurav-saroya/
+</p>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
@@ -50,30 +54,16 @@
 ## GitHub Statistics
 
 <p align = 'center'>
- <a href="https://github-readme-stats.vercel.app/api?username=aryan-r03&cache_seconds=1800&show_icons=true"></a>
+  <a href="https://github.com/abhi-saurav-saroya?tab=repositories#gh-dark-mode-only"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=abhi-saurav-saroya&cache_seconds=1800&theme=gotham&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"  width="48%" alt="@abhi-saurav-saroya's github-readme-stats"/></a>
 </p>
-
-<p align = 'center'>
-<a href="https://github.com/abhi-saurav-saroya?tab=repositories#gh-dark-mode-only"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=abhi-saurav-saroya&cache_seconds=1800&theme=gotham&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"  width="48%" alt="@abhi-saurav-saroya's github-readme-stats"/></a>
-<a href="https://github.com/abhi-saurav-saroya?tab=repositories#gh-dark-mode-only"><img src="https://github-streak-stats-ruby.vercel.app?user=abhi-saurav-saroya&cache_seconds=1800&theme=gotham&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"  width="48%" alt="@abhi-saurav-saroya's github-readme-streak-stats"/></a>
-</p>
-
 
 <p align="center">
-    <a href="https://wakatime.com/@abhi-saurav-saroya">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhi-saurav-saroya&cache_seconds=1800&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Total%20Contribution%20in%20all%20Repo" width="95%" alt="activity graph">
-    </a>
+  <img src="https://streak-stats.demolab.com?user=abhi-saurav-saroya&theme=gotham&hide_border=true" width="60%" />
 </p>
-
-
-<!-- <p align="center">
-<a href="https://github.com/pulls?q=is%3Apr+author%3Aabhi-saurav-saroya+archived%3Afalse+is%3Aclosed#gh-dark-mode-only"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhi-saurav-saroya&cache_seconds=1800&theme=gotham&utcOffset=5.30"  width="31%" alt="@abhi-saurav-saroya's productive-time"/></a>
-<a href="https://github.com/issues?q=is%3Aissue+author%3Aabhi-saurav-saroya+archived%3Afalse+is%3Aclosed#gh-dark-mode-only"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhi-saurav-saroya&cache_seconds=1800&theme=gotham&hide_border=true"  width="64%" alt="@abhi-saurav-saroya's profile-details"/></a> -->
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abhi-saurav-saroya&layout=compact&theme=tokyonight" width="50%"/>
 </p>
-
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
@@ -88,28 +78,6 @@
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 </p>
-
-## Current Focus
-
-```python
-class Abhi:
-    def __init__(self):
-        self.focus = "Data Science"
-        self.languages = ["C", "C++", "Python"]
-        self.approach = "Learn fundamentals first, scale later"
-
-    def mindset(self):
-        print("Consistency > Motivation")
-
-
-def main():
-    me = Abhi()
-    me.mindset()
-
-
-if __name__ == "__main__":
-    main()
-```
 
 ## Connect With Me
 
@@ -128,14 +96,12 @@ if __name__ == "__main__":
   </a>
 </p>
 
-
 <p align="center">
   <a href="https://github.com/abhi-saurav-saroya">
   <img src="https://komarev.com/ghpvc/?username=abhi-saurav-saroya&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
   </a>
 </p>
 
----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer"/>
